@@ -43,6 +43,7 @@ A More Complete List of AI Directories are available on **[best-of-ai/ai-directo
 - [AI For Developers](https://aifordevelopers.org) - Access curated AI SDKs, copilots, and APIs to supercharge your development workflow.
 - [There's an AI](https://theresanai.com) - The best AI Tools Directory
 - [Future Tools](https://futuretools.io) - Stay up-to-date on AI Tools
+- [Stepthrough](https://learn.ynteractive.com/content/ai-tools) - Free, reviewed AI tools directory (2,400+ tools) with hands-on lessons
 
 
 ---
